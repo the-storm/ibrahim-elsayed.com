@@ -1,0 +1,1 @@
+import{B as e,U as t,b as n}from"../modules/shiki-BRL7ammR.js";import{_t as r}from"../index-BM4-anpr.js";var i={},a={class:`slidev-layout full w-full h-full`};function o(r,i){return e(),n(`div`,a,[t(r.$slots,`default`,{class:`w-full h-full`})])}var s=r(i,[[`render`,o]]);export{s as t};
