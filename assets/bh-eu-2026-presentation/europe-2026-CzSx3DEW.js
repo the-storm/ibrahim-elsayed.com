@@ -1,0 +1,1 @@
+var e=`/assets/bh-eu-2026-presentation/europe-2026-C6ZsUAeg.png`;export{e as t};
